@@ -11,10 +11,10 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from stringlab.model import *
-from stringlab.simulation import simulate, _integrate
-from stringlab.numerics import fft, dft, inverse_iteration
-from stringlab.audio import spectrum, spectrogram, peak_frequency, write_wav
+from string_project.model import *
+from string_project.simulation import simulate, _integrate
+from string_project.numerics import fft, dft, inverse_iteration
+from string_project.audio import spectrum, spectrogram, peak_frequency, write_wav
 
 OUT = Path(__file__).resolve().parents[1]/'output'
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 11, 'axes.spines.top': False,

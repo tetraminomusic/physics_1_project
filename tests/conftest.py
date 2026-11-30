@@ -7,4 +7,4 @@ def pytest_addoption(parser):
 
 def pytest_configure(config):
     if config.getoption('--gui'):
-        os.environ['STRINGLAB_GUI_TEST'] = '1'
+        os.environ['STRING_PROJECT_GUI_TEST'] = '1'

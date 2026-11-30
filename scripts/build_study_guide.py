@@ -5,6 +5,7 @@ from reportlab.lib.pagesizes import A4
 
 
 def main():
+    (OUT/'pdf').mkdir(parents=True, exist_ok=True)
     pages = [
         ('Что вы должны уметь объяснить', [
             ('Смысл проекта за минуту', 'Мы моделируем поперечные колебания натянутой струны с изгибной жёсткостью. Изгиб повышает высокие обертоны относительно кратных основной частоты. Но разностная сетка и временная схема тоже сдвигают частоты. Поэтому сначала проверяем методы, затем делаем выводы о звуке. Контакт с ладами добавляет нелинейность и высокочастотные составляющие.'),
@@ -73,7 +74,7 @@ def main():
             story.append(Paragraph(heading, styles['SubRU']))
             story.append(paragraph(text))
     doc = SimpleDocTemplate(str(OUT/'pdf'/'study_guide.pdf'), pagesize=A4, leftMargin=44, rightMargin=44, topMargin=51, bottomMargin=44,
-                            title='Теория и подготовка к защите StringLab')
+                            title='Теория и подготовка к защите Струна гитары и рояля')
     doc.build(story, onFirstPage=footer, onLaterPages=footer)
     print('Created study_guide.pdf')
 

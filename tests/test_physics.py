@@ -1,9 +1,9 @@
 from dataclasses import replace
 import numpy as np
 import pytest
-from stringlab.model import Parameters, PRESETS, operators, discrete_frequencies, qr_frequencies, initial_state, fret_geometry, explicit_limit
-from stringlab.numerics import dense_bands, inverse_iteration
-from stringlab.simulation import simulate, contact
+from string_project.model import Parameters, PRESETS, operators, discrete_frequencies, qr_frequencies, initial_state, fret_geometry, explicit_limit
+from string_project.numerics import dense_bands, inverse_iteration
+from string_project.simulation import simulate, contact
 
 
 @pytest.mark.parametrize('name', list(PRESETS))

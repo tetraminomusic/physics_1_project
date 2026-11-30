@@ -1,6 +1,6 @@
 import wave
 import numpy as np
-from stringlab.audio import spectrum, spectrogram, peak_frequency, write_wav
+from string_project.audio import spectrum, spectrogram, peak_frequency, write_wav
 
 
 def test_peak_and_wav(tmp_path):

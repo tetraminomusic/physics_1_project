@@ -3,5 +3,5 @@ if __name__ == '__main__':
     if '--self-test' in sys.argv:
         import pytest
         raise SystemExit(pytest.main(['--gui', 'tests/test_gui.py', '-q', '--junitxml=output/data/gui_test_results.xml']))
-    from stringlab.gui import main
+    from string_project.gui import main
     main()

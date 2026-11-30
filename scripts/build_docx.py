@@ -65,7 +65,7 @@ def main():
     cap.font.color.rgb = RGBColor(82, 96, 116)
     cap.paragraph_format.space_after = Pt(8)
     hp = section.header.paragraphs[0]
-    hp.text = 'StringLab / А2 / Вычислительная механика'
+    hp.text = 'Струна гитары и рояля / А2 / Вычислительная механика'
     hp.style = doc.styles['Normal']
     for run in hp.runs:
         run.font.size = Pt(8)
@@ -147,7 +147,7 @@ def main():
     doc.core_properties.title = 'Струна гитары и рояля Изгибная жёсткость и звук'
     doc.core_properties.subject = 'Учебный проект А2 по вычислительной механике'
     doc.core_properties.author = ''
-    output = ROOT/'output'/'editable'/'StringLab_report.docx'
+    output = ROOT/'output'/'editable'/'string_project_report.docx'
     doc.save(output)
     print(output)
 

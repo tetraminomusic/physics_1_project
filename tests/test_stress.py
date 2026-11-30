@@ -2,8 +2,8 @@
 from dataclasses import replace
 import numpy as np
 import pytest
-from stringlab.model import Parameters, PRESETS, operators, discrete_frequencies, explicit_limit
-from stringlab.simulation import simulate
+from string_project.model import Parameters, PRESETS, operators, discrete_frequencies, explicit_limit
+from string_project.simulation import simulate
 
 
 @pytest.mark.parametrize('name', list(PRESETS))
@@ -57,9 +57,9 @@ def test_high_contact_loads():
 
 def test_contact_against_independent_scipy_dop853():
     from scipy.integrate import solve_ivp
-    from stringlab.model import initial_state, fret_geometry
-    from stringlab.numerics import dense_bands
-    from stringlab.simulation import contact
+    from string_project.model import initial_state, fret_geometry
+    from string_project.numerics import dense_bands
+    from string_project.simulation import contact
     p = replace(Parameters(), nodes=21, frets=True, amplitude=.004, duration=.004, oversample=32)
     kb, cb, dx = operators(p)
     k, c = dense_bands(*kb), dense_bands(*cb)

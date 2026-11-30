@@ -1,20 +1,20 @@
 """Opt-in native GUI integration test; needs a macOS desktop session.
 
-Run STRINGLAB_GUI_TEST=1 .venv/bin/python -m pytest tests/test_gui.py -q
+Run STRING_PROJECT_GUI_TEST=1 .venv/bin/python -m pytest tests/test_gui.py -q
 The test exercises our own widgets and handlers, and closes its own window.
 """
 import os
 import time
 import pytest
 
-pytestmark = pytest.mark.skipif(os.environ.get('STRINGLAB_GUI_TEST') != '1', reason='Native window requires STRINGLAB_GUI_TEST=1 and desktop access')
+pytestmark = pytest.mark.skipif(os.environ.get('STRING_PROJECT_GUI_TEST') != '1', reason='Native window requires STRING_PROJECT_GUI_TEST=1 and desktop access')
 
 
 def test_window_controls_and_background_worker(monkeypatch):
     import tkinter as tk
-    from stringlab.gui import StringLab
+    from string_project.gui import StringProject
     root = tk.Tk()
-    app = StringLab(root)
+    app = StringProject(root)
     try:
         root.update()
         app.vars['duration'].set(.25)
@@ -74,7 +74,7 @@ def test_window_controls_and_background_worker(monkeypatch):
             def player(*args, **kwargs):
                 calls.append(args)
                 return FakePlayer()
-            monkeypatch.setattr('stringlab.gui.subprocess.Popen', player)
+            monkeypatch.setattr('string_project.gui.subprocess.Popen', player)
             app.play()
             assert len(calls) == 1
             app.eq_gains[4].set(8)

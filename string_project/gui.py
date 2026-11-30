@@ -21,17 +21,17 @@ from .equalizer import CENTERS, process as apply_equalizer, response as eq_respo
 BG, PANEL, FG, MUTED, ACCENT = '#0c1220', '#151e30', '#ecf1fa', '#95a8c5', '#55d9bf'
 
 
-class StringLab:
+class StringProject:
     def __init__(self, root):
         self.root = root
-        root.title('StringLab · физика гитарной струны')
+        root.title('Струна гитары и рояля')
         root.geometry('1320x880')
         root.minsize(1100, 760)
         root.configure(bg=BG)
         self.result, self.busy, self.player = None, False, None
         self.play_started, self.play_counter = None, 0
         self.messages = queue.Queue()
-        self.temp = tempfile.TemporaryDirectory(prefix='stringlab-')
+        self.temp = tempfile.TemporaryDirectory(prefix='string-project-')
         self.vars, self.labels = {}, {}
         self.animation, self.frame_clock = False, time.monotonic()
         self.eq_dirty, self.eq_after = True, None
@@ -535,7 +535,7 @@ class StringLab:
 
 def main():
     root = tk.Tk()
-    app = StringLab(root)
+    app = StringProject(root)
     root.after(300, app.calculate)
     root.mainloop()
 

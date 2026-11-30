@@ -3,9 +3,9 @@ from pathlib import Path
 from dataclasses import replace
 import json
 import numpy as np
-from stringlab.model import Parameters, PRESETS, qr_frequencies, explicit_limit, initial_state
-from stringlab.simulation import simulate
-from stringlab.audio import spectrum, peak_frequency
+from string_project.model import Parameters, PRESETS, qr_frequencies, explicit_limit, initial_state
+from string_project.simulation import simulate
+from string_project.audio import spectrum, peak_frequency
 
 ROOT = Path(__file__).resolve().parents[1]
 

@@ -1,4 +1,4 @@
-"""StringLab: finite-difference stiff-string experiments."""
+"""Струна гитары и рояля: finite-difference stiff-string experiments."""
 import os
 from pathlib import Path
 

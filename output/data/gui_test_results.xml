@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="9.261" timestamp="2026-11-30T17:55:08.637527+03:00" hostname="MacBook-Pro-Kirill-3.local"><testcase classname="tests.test_gui" name="test_window_controls_and_background_worker" time="9.250" /></testsuite></testsuites>

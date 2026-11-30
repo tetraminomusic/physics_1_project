@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 from scipy.signal import sosfilt, sosfreqz
-from stringlab.equalizer import coefficients, filter_sos, process, response, CENTERS
+from string_project.equalizer import coefficients, filter_sos, process, response, CENTERS
 
 
 def test_flat_equalizer_identity():

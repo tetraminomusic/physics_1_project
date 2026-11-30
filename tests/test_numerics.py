@@ -1,6 +1,6 @@
 import numpy as np
 import pytest
-from stringlab.numerics import band_factor, band_solve, band_mv, dense_bands, shifted_qr, inverse_iteration, fft, dft, decimate
+from string_project.numerics import band_factor, band_solve, band_mv, dense_bands, shifted_qr, inverse_iteration, fft, dft, decimate
 
 
 @pytest.mark.parametrize('n', [3, 11, 80])
