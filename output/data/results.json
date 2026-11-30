@@ -1,0 +1,298 @@
+{
+  "presets": {
+    "Гитара · 1-я струна": {
+      "f1": 334.6044515456545,
+      "B": 1.2519216971239134e-05,
+      "mu": 0.00038288160465625606
+    },
+    "Гитара · 6-я струна": {
+      "f1": 82.88782577383891,
+      "B": 0.00010037928198286688,
+      "mu": 0.0065
+    },
+    "Рояль · середина": {
+      "f1": 269.19155232574224,
+      "B": 0.00030578182130473194,
+      "mu": 0.006126105674500097
+    },
+    "Рояль · верх": {
+      "f1": 2556.9151520468336,
+      "B": 0.009540392824707637,
+      "mu": 0.003920707631680062
+    }
+  },
+  "convergence": {
+    "space_order_mode5": 1.9996657535650648,
+    "newmark_time_order": 1.9939157340331082,
+    "explicit_time_order": 2.0030392213278065
+  },
+  "stability": {
+    "Гитара · 1-я струна": {
+      "max_nodes_at_44100": 66,
+      "empirical_neighbours": {
+        "65": true,
+        "66": true,
+        "67": false
+      }
+    },
+    "Гитара · 6-я струна": {
+      "max_nodes_at_44100": 177,
+      "empirical_neighbours": {
+        "176": true,
+        "177": true,
+        "178": false
+      }
+    },
+    "Рояль · середина": {
+      "max_nodes_at_44100": 67,
+      "empirical_neighbours": {
+        "66": true,
+        "67": true,
+        "68": false
+      }
+    },
+    "Рояль · верх": {
+      "max_nodes_at_44100": 8,
+      "empirical_neighbours": {
+        "7": true,
+        "8": true,
+        "9": false
+      }
+    }
+  },
+  "B_fits": [
+    {
+      "method": "newmark",
+      "oversample": 1,
+      "B_physical": 0.00030578182130473194,
+      "B_QR": 0.00029611163715825535,
+      "B_spectrum": 4.3919811065137805e-05,
+      "maximum_peak_error_hz": 0.0019118598570457834,
+      "seconds": 0.1047928329790011
+    },
+    {
+      "method": "newmark",
+      "oversample": 4,
+      "B_physical": 0.00030578182130473194,
+      "B_QR": 0.00029611163715825535,
+      "B_spectrum": 0.00027992642819203104,
+      "maximum_peak_error_hz": 0.0019290224790893262,
+      "seconds": 0.4043227080255747
+    },
+    {
+      "method": "newmark",
+      "oversample": 16,
+      "B_physical": 0.00030578182130473194,
+      "B_QR": 0.00029611163715825535,
+      "B_spectrum": 0.00029508540862099706,
+      "maximum_peak_error_hz": 0.0019155466216034256,
+      "seconds": 1.6418347910512239
+    },
+    {
+      "method": "explicit",
+      "oversample": 16,
+      "B_physical": 0.00030578182130473194,
+      "B_QR": 0.00029611163715825535,
+      "B_spectrum": 0.0002965925773498362,
+      "maximum_peak_error_hz": 0.0019287048066871648,
+      "seconds": 1.5608803330687806
+    }
+  ],
+  "contact": {
+    "convergence": [
+      {
+        "oversample": 2,
+        "maximum_energy_error": 0.03640993541939275,
+        "max_penetration_m": 0.00021416479774715195,
+        "newton_iterations": 4,
+        "newton_residual": 1.9555186276152178e-11
+      },
+      {
+        "oversample": 4,
+        "maximum_energy_error": 0.010153154656391883,
+        "max_penetration_m": 0.00022353273030769824,
+        "newton_iterations": 4,
+        "newton_residual": 1.9759415410944197e-11
+      },
+      {
+        "oversample": 8,
+        "maximum_energy_error": 0.0028582695099133026,
+        "max_penetration_m": 0.00021447812771544037,
+        "newton_iterations": 3,
+        "newton_residual": 1.3247198416181402e-11
+      },
+      {
+        "oversample": 16,
+        "maximum_energy_error": 0.0005652164159566375,
+        "max_penetration_m": 0.00023323371844367067,
+        "newton_iterations": 3,
+        "newton_residual": 1.9954275468654174e-11
+      }
+    ],
+    "audio_penetration_m": 0.00021405731926079762,
+    "audio_max_newton_iterations": 3,
+    "highband_force_ratio": 47.58734334092401
+  },
+  "accuracy_cost": [
+    {
+      "method": "newmark",
+      "oversample": 1,
+      "steps": 441,
+      "error": 0.010230014527064842,
+      "seconds": 0.000322166015394032
+    },
+    {
+      "method": "newmark",
+      "oversample": 2,
+      "steps": 882,
+      "error": 0.003626591158391616,
+      "seconds": 0.0008870000019669533
+    },
+    {
+      "method": "newmark",
+      "oversample": 4,
+      "steps": 1764,
+      "error": 0.0009735928920846359,
+      "seconds": 0.0016832919791340828
+    },
+    {
+      "method": "newmark",
+      "oversample": 8,
+      "steps": 3528,
+      "error": 0.0002475833589018605,
+      "seconds": 0.0034358339617028832
+    },
+    {
+      "method": "newmark",
+      "oversample": 16,
+      "steps": 7056,
+      "error": 6.21574237432039e-05,
+      "seconds": 0.00648704101331532
+    },
+    {
+      "method": "explicit",
+      "oversample": 1,
+      "steps": 441,
+      "error": 0.009404436754805031,
+      "seconds": 0.0002936249366030097
+    },
+    {
+      "method": "explicit",
+      "oversample": 2,
+      "steps": 882,
+      "error": 0.0020815390886867995,
+      "seconds": 0.0007607919396832585
+    },
+    {
+      "method": "explicit",
+      "oversample": 4,
+      "steps": 1764,
+      "error": 0.0005035619722224514,
+      "seconds": 0.0016739999409765005
+    },
+    {
+      "method": "explicit",
+      "oversample": 8,
+      "steps": 3528,
+      "error": 0.0001248395214066035,
+      "seconds": 0.0030791659373790026
+    },
+    {
+      "method": "explicit",
+      "oversample": 16,
+      "steps": 7056,
+      "error": 3.11442019576124e-05,
+      "seconds": 0.006132708047516644
+    }
+  ],
+  "energy_max_relative_drift": 4.707345624410664e-14,
+  "inverse_iteration_residual": 1.702824128776998e-13,
+  "even_modes_relative_max": 3.8291251553973075e-15,
+  "guitar_B_grid": [
+    {
+      "nodes": 101,
+      "B_physical": 1.2519216971239134e-05,
+      "B_QR_fit": -6.966493356269033e-05
+    },
+    {
+      "nodes": 201,
+      "B_physical": 1.2519216971239134e-05,
+      "B_QR_fit": -8.075373507627835e-06
+    },
+    {
+      "nodes": 301,
+      "B_physical": 1.2519216971239134e-05,
+      "B_QR_fit": 3.362060308998348e-06
+    }
+  ],
+  "guitar_B_richardson": 1.2516505746636597e-05,
+  "window_experiment": {
+    "durations": [
+      0.05,
+      0.1,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "rect_bin": [
+      1.0606640624999955,
+      1.0606640624999955,
+      1.0606640624999955,
+      0.28516113281250455,
+      0.28516113281250455
+    ],
+    "rect_interpolated": [
+      0.22539637831607706,
+      0.13705603556707047,
+      0.11948261164735641,
+      0.06238677681955096,
+      0.024605886797985477
+    ],
+    "hann_bin": [
+      1.0606640624999955,
+      1.0606640624999955,
+      1.0606640624999955,
+      0.28516113281250455,
+      0.28516113281250455
+    ],
+    "hann_interpolated": [
+      0.020016666097092184,
+      0.0176892764888521,
+      0.012961971443473885,
+      0.007517100444204061,
+      0.0025934594028171887
+    ]
+  },
+  "fft_timings": [
+    {
+      "size": 64,
+      "fft_seconds": 1.0582967661321163e-05,
+      "dft_seconds": 5.245895590633154e-05,
+      "max_error": 1.5282093909219279e-13
+    },
+    {
+      "size": 128,
+      "fft_seconds": 1.2625008821487427e-05,
+      "dft_seconds": 0.0001580000389367342,
+      "max_error": 9.45844548042744e-13
+    },
+    {
+      "size": 256,
+      "fft_seconds": 1.6542035154998302e-05,
+      "dft_seconds": 0.0005653750849887729,
+      "max_error": 1.3516196353808374e-12
+    },
+    {
+      "size": 512,
+      "fft_seconds": 2.0290957763791084e-05,
+      "dft_seconds": 0.002256832900457084,
+      "max_error": 5.163157701560849e-12
+    },
+    {
+      "size": 1024,
+      "fft_seconds": 2.9833056032657623e-05,
+      "dft_seconds": 0.009109250036999583,
+      "max_error": 1.7845813743073374e-11
+    }
+  ]
+}
