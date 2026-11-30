@@ -1,0 +1,3 @@
+Полная повторная проверка по ТЗ: 82 passed, 0 failed, 0 skipped.
+Команда: python -m pytest --gui -q
+Включён тест родного окна. Подробный протокол: test_results.xml
